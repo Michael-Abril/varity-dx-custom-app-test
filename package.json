@@ -1,0 +1,13 @@
+{
+  "name": "dx-custom-app",
+  "version": "1.0.0",
+  "description": "Custom Express app built with AI coding tool — DX test",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}

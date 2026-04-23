@@ -1,3 +1,14 @@
 node_modules/
 .env
 *.log
+
+# Added by Varity
+__pycache__/
+*.pyc
+.env.local
+.env.*.local
+dist/
+build/
+.venv/
+venv/
+.DS_Store
